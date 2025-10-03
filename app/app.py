@@ -8,6 +8,7 @@ import face_recognition
 from datetime import datetime
 import traceback
 
+
 import utils
 from db import mark_attendance_unique, get_all_attendance
 
@@ -185,3 +186,4 @@ def attendance_csv():
 
 if __name__ == "__main__":
     app.run(host="0.0.0.0", port=5000)
+
